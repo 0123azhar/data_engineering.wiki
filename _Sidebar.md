@@ -1,3 +1,3 @@
-python
-shell scripting
-sql
+# python
+# shell scripting
+# sql
